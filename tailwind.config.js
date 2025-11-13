@@ -1,32 +1,23 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
-    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
-    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
+    "./src/app/**/*.{js,jsx,ts,tsx}",
+    "./src/components/**/*.{js,jsx,ts,tsx}"
   ],
   theme: {
     extend: {
-      animation: {
-        'fade-in': 'fadeIn 1s ease-in',
-        'slide-up': 'slideUp 0.5s ease-out',
-        'float': 'float 3s ease-in-out infinite',
+      colors: {
+        bg: "#0f172a",
+        surface: "#0f172a",
+        card: "#111827",
+        pane: "#1e293b",
+        accent: "#38bdf8",
+        softText: "#cbd5e1"
       },
-      keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        slideUp: {
-          '0%': { transform: 'translateY(20px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
-        },
-        float: {
-          '0%, 100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-20px)' },
-        },
-      },
-    },
+      backgroundImage: {
+        'hero-glow': 'radial-gradient(ellipse at 10% 10%, rgba(56,189,248,0.08), transparent 20%), radial-gradient(ellipse at 90% 90%, rgba(139,92,246,0.06), transparent 20%)'
+      }
+    }
   },
-  plugins: [],
-}
+  plugins: []
+};
